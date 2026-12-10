@@ -34,6 +34,7 @@ This repository collects resources that support learning, research, and developm
   - [Rendering, Graphics & XR Runtime APIs](#rendering-graphics--xr-runtime-apis)
 - [Awesome Projects](#awesome-projects)
   - [Student Research Starters](#student-research-starters)
+  - [Research Projects (Paper Code & Datasets)](#research-projects-paper-code--datasets)
   - [AI](#ai)
 - [Inspiration](#inspiration)
   - [Education](#education)
@@ -374,6 +375,36 @@ Open-source projects that run on common lab hardware (Quest 3/3S, phones, a brow
 
 #### Creative tools
 - [Open Brush](https://github.com/icosa-foundation/open-brush) - Community fork of Tilt Brush; a full VR app codebase to study or extend
+
+### Research Projects (Paper Code & Datasets)
+
+Official code or data released with XR research papers. Useful as baselines to reproduce before extending.
+
+#### Interaction and AI in XR
+- [MR-Compare](https://github.com/changruizhu96/MR-Compare) - Spatially grounded visual comparison of 3D Gaussian Splatting, meshes, and the physical environment in MR (IEEE ISMAR 2026)
+- [ProCap](https://ZimoCao.github.io/ProCap/) - Project page with source code, pre-trained models, the RGBP dataset, and an XR Privacy SDK (IEEE VR 2026)
+- [XR-Objects](https://github.com/google/xr-objects) - Google prototype that anchors LLM queries and digital actions onto real objects ("Augmented Object Intelligence")
+- [LLMR](https://github.com/microsoft/LLMR) - Microsoft framework for creating and modifying interactive Unity scenes with LLMs in real time
+
+#### Perception, displays, and ergonomics (NYU Immersive Computing Lab)
+- [what-is-hdr](https://github.com/NYU-ICL/what-is-hdr) - Perceptual impact of luminance and contrast in immersive displays (SIGGRAPH 2025)
+- [PEAPODs](https://github.com/NYU-ICL/pea-pods) - Perceptual evaluation of power-saving algorithms for XR displays (SIGGRAPH 2024)
+- [xr-ergonomics-neck-comfort](https://github.com/NYU-ICL/xr-ergonomics-neck-comfort) - Modeling and predicting neck muscle contraction in VR/AR (SIGGRAPH 2023)
+- [xr-emg-force-interface](https://github.com/NYU-ICL/xr-emg-force-interface) - Force-aware VR/AR interaction via electromyography (SIGGRAPH Asia 2022)
+
+#### Scene understanding from egocentric devices
+- [SceneScript](https://github.com/facebookresearch/scenescript) - Meta's code release for reconstructing room layouts as structured language
+- [EgoLifter](https://github.com/facebookresearch/egolifter) - Open-world 3D segmentation for egocentric perception (ECCV 2024)
+
+#### Full-body pose and avatars from headset signals
+- [AvatarPoser](https://github.com/eth-siplab/AvatarPoser) - Full-body pose from headset and controller poses only (ECCV 2022)
+- [EgoPoser](https://github.com/eth-siplab/EgoPoser) - Real-time egocentric pose estimation from sparse and intermittent observations (ECCV 2024)
+- [EgoAllo](https://github.com/brentyi/egoallo) - Body and hand motion estimation from egocentric sensing
+- [ava-256](https://github.com/facebookresearch/ava-256) - Train universal codec avatars (Meta)
+
+#### Egocentric datasets
+- [Ego4D](https://github.com/facebookresearch/Ego4d) - Large egocentric video dataset with download, visualization, and feature tools
+- [Nymeria](https://github.com/facebookresearch/nymeria_dataset) - Egocentric full-body motion dataset recorded with Project Aria glasses and motion capture
 
 ### AI
 - [AI Building Blocks Demos](https://github.com/dilmerv/AIBuildingBlocksDemos) - Samples including Object Detection, Large Language Models (LLMs), Text To Speech (TTS), and Speech To Text (STT).
