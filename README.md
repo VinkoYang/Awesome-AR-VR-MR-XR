@@ -32,6 +32,10 @@ This repository collects resources that support learning, research, and developm
   - [Computer Vision Libraries](#computer-vision-libraries)
   - [Hand & Body Tracking](#hand--body-tracking)
   - [Rendering, Graphics & XR Runtime APIs](#rendering-graphics--xr-runtime-apis)
+- [Awesome Projects](#awesome-projects)
+  - [Student Research Starters](#student-research-starters)
+  - [Research Projects (Paper Code & Datasets)](#research-projects-paper-code--datasets)
+  - [AI](#ai)
 - [Inspiration](#inspiration)
   - [Education](#education)
   - [Holoportation](#holoportation)
@@ -108,6 +112,7 @@ This repository collects resources that support learning, research, and developm
 
 ### Consumer VR
 - **[Meta Quest 3 / Quest Pro](https://www.meta.com/quest/)** – Leading consumer VR platform
+- **[Meta Quest 3S](https://www.meta.com/quest/quest-3s/)** – Lower-cost Quest with color passthrough; works with the Passthrough Camera API samples below
 - **[PlayStation VR2](https://www.playstation.com/en-us/ps5/ps-vr2/)** – Console-based VR
 
 ### Premium/Professional XR
@@ -116,6 +121,7 @@ This repository collects resources that support learning, research, and developm
 - **[HTC Vive XR Elite](https://www.vive.com/us/product/vive-xr-elite/)** – High-end VR headset
 - **[Varjo XR Series](https://varjo.com/)** – Professional XR with ultra-high resolution
 - **[Magic Leap 2](https://www.magicleap.com/)** – Spatial computing platform
+- **[Samsung Galaxy XR](https://www.samsung.com/us/xr/galaxy-xr/galaxy-xr/)** – First Android XR headset
 ---
 
 ## Frameworks
@@ -164,6 +170,10 @@ Frameworks supporting advanced spatial interaction, environmental understanding,
 - Magic Leap SDK [Magic Leap 2 Developer Portal](https://ml2-developer.magicleap.com/) [Magic Leap Developer Documentation](https://developer-docs.magicleap.cloud/)
 - Varjo XR SDK
 - Apple VisionOS Spatial frameworks (RealityKit + spatial APIs)
+- [Android XR / Jetpack XR SDK](https://developer.android.com/develop/xr/jetpack-xr-sdk) - Google's SDK for Android XR headsets and glasses; Unity support via [Android XR for Unity](https://developer.android.com/develop/xr/unity). Samples: [android/xr-samples](https://github.com/android/xr-samples)
+- [Meta Spatial SDK](https://developers.meta.com/horizon/develop/spatial-sdk) - Build Horizon OS apps with Kotlin and Android tooling instead of a game engine. Samples: [Meta-Spatial-SDK-Samples](https://github.com/meta-quest/Meta-Spatial-SDK-Samples)
+- [StereoKit](https://github.com/StereoKit/StereoKit) - Code-first C# XR engine on OpenXR; small API, quick to prototype
+- [Godot XR Tools](https://github.com/GodotVR/godot-xr-tools) - AR/VR helper scenes for the open-source Godot engine
 
 
 ### Web‑based XR Frameworks
@@ -174,6 +184,11 @@ A‑Frame
 ZapWorks WebAR
 8th Wall WebXR
 - [WebXR Device API Specification](https://github.com/immersive-web/webxr) - Repository for the WebXR Device API Specification.
+- [Immersive Web SDK (IWSDK)](https://github.com/meta/immersive-web-sdk) - Meta's WebXR framework on Three.js with interactions, locomotion, and spatial UI
+- [WebSpatial SDK](https://github.com/webspatial/webspatial-sdk) - Spatialize React/HTML apps for visionOS and other spatial browsers
+- [@react-three/xr](https://github.com/pmndrs/xr) - VR/AR for react-three-fiber
+- [Needle Engine](https://github.com/needle-tools/needle-engine-support) - Web 3D/XR engine with Unity and Blender export; supports iOS WebXR
+- [WebXR Samples](https://github.com/immersive-web/webxr-samples) - Official minimal samples of the WebXR Device API
 - [ZapWorks](https://zap.works) - All-in-one AR toolkit to build, publish, and analyze AR solutions. Built by Zappar, the company behind the [AR cardboard](#hardware).
 
 
@@ -193,6 +208,10 @@ Tools that provide an authoring environment for creating XR content without prog
 ### Tracking / SLAM / Visual–Inertial Estimation
 - **[OpenVINS](https://github.com/rpng/open_vins)** – Open-source visual-inertial SLAM framework
 - **[ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3)** – Versatile SLAM system for monocular, stereo, and RGB-D cameras
+- [MASt3R-SLAM](https://github.com/rmurai0610/MASt3R-SLAM) - Real-time dense monocular SLAM built on 3D reconstruction priors (CVPR 2025)
+- [VGGT](https://github.com/facebookresearch/vggt) - Feed-forward transformer that predicts camera poses, depth, and point maps from one or many images (CVPR 2025 Best Paper)
+- [MapAnything](https://github.com/facebookresearch/map-anything) - Feed-forward metric 3D reconstruction from images plus optional calibration or pose inputs
+- [Depth Anything 3](https://github.com/ByteDance-Seed/Depth-Anything-3) - Depth and pose estimation from any number of views
 
 ### Computer Vision Libraries（for XR perception）
 - [OpenCV](https://opencv.org) - Open Source Computer Vision Library
@@ -200,9 +219,22 @@ Tools that provide an authoring environment for creating XR content without prog
 ### Hand Tracking / Body Tracking / Interaction Perception
 - **[Unity XR Interaction Toolkit](https://docs.unity3d.com/Manual/XRInteractionToolkit.html)** – Standard cross-XR interaction framework for Unity
 - **[VRTK (Virtual Reality Toolkit)](https://github.com/ExtendRealityLtd/VRTK)** – Comprehensive VR interaction framework
-- [MediaPipe Hands / Hand Landmarker（Google）](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) - 21‑point 3D hand landmarks for AR/VR gesture interaction.
+- [MediaPipe Hands / Hand Landmarker（Google）](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) - 21‑point 3D hand landmarks for AR/VR gesture interaction. Samples: [mediapipe-samples](https://github.com/google-ai-edge/mediapipe-samples)
+- [Unity-Movement (Meta)](https://github.com/oculus-samples/Unity-Movement) - Body, eye, and face tracking samples for Quest
+- [HaMeR](https://github.com/geopavlakos/hamer) - 3D hand mesh reconstruction from a single image with transformers
+- [WiLoR](https://github.com/rolpotamias/WiLoR) - End-to-end 3D hand localization and reconstruction in the wild
 
 ### Rendering, Graphics & XR Runtime APIs
+
+- [Monado](https://gitlab.freedesktop.org/monado/monado) - Open-source OpenXR runtime (Collabora)
+- [ALVR](https://github.com/alvr-org/ALVR) - Stream PC VR to standalone headsets over Wi-Fi
+- [WiVRn](https://github.com/WiVRn/WiVRn) - OpenXR streaming from Linux to standalone headsets
+- [Steam Audio](https://github.com/ValveSoftware/steam-audio) - Open-source spatial audio with Unity, Unreal, and FMOD plugins
+- [gsplat](https://github.com/nerfstudio-project/gsplat) - CUDA-accelerated Gaussian splatting rasterization and training library
+- [SuperSplat](https://github.com/playcanvas/supersplat) - Browser-based Gaussian splat editor
+- [Spark](https://github.com/sparkjsdev/spark) - Gaussian splatting renderer for Three.js, WebXR capable
+- [UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting) - Gaussian splat rendering in Unity
+- [MetalSplatter](https://github.com/scier/MetalSplatter) - Gaussian splat rendering with Metal on iOS, macOS, and visionOS
 
 
 ---
@@ -300,6 +332,79 @@ Inspirational videos/sources are ordered by their field of application.
 
 ---
 ## Awesome Projects
+
+### Student Research Starters
+
+Open-source projects that run on common lab hardware (Quest 3/3S, phones, a browser) and are small enough for a student to clone, run, and extend within a semester. Some entries include a possible starting question.
+
+#### Quest mixed reality and the passthrough camera
+- [Unity-PassthroughCameraApiSamples](https://github.com/oculus-samples/Unity-PassthroughCameraApiSamples) - Meta's official samples for reading Quest passthrough camera frames in Unity. *Starting question: how accurate is camera-to-world projection for objects at different distances?*
+- [QuestCameraKit](https://github.com/xrdevrob/QuestCameraKit) - Templates that run object detection, QR tracking, color picking, and shader effects on the Quest camera feed. *Starting question: on-device vs. server-side detection latency and accuracy.*
+- [Unity-DepthAPI](https://github.com/oculus-samples/Unity-DepthAPI) - Real-time dynamic occlusion with the Quest depth API. *Starting question: does occlusion change reach or placement accuracy in an MR task?*
+- [Unity-MRMotifs](https://github.com/oculus-samples/Unity-MRMotifs) - Small MR mechanic samples (passthrough transitions, colocation, instant placement)
+- [Unity-SharedSpatialAnchors](https://github.com/oculus-samples/Unity-SharedSpatialAnchors) / [Unity-LocalMultiplayerMR](https://github.com/oculus-samples/Unity-LocalMultiplayerMR) - Colocated multi-user MR. *Starting question: anchor drift between two headsets over a session.*
+- [Unity-Discover](https://github.com/oculus-samples/Unity-Discover) - Showcase of passthrough, Scene API, spatial anchors, and colocation in one app
+
+#### Phone AR
+- [AR Foundation Samples](https://github.com/Unity-Technologies/arfoundation-samples) - Unity sample scenes for plane detection, image tracking, meshing, occlusion, and face tracking on ARCore/ARKit
+- [ARCore Android SDK](https://github.com/google-ar/arcore-android-sdk) - Native Android samples, including Geospatial and Depth API
+- [AR.js](https://github.com/AR-js-org/AR.js) - Marker, image, and location-based AR in the browser; no app install
+
+#### AI and LLM agents in XR
+- [XR Blocks](https://github.com/google/xrblocks) - Google's WebXR + AI library for prototyping AI-driven XR interactions. *Starting question: compare an LLM-driven assistant against a scripted one in the same WebXR task.*
+- [XARP](https://github.com/HAL-UCSB/xarp) - Python toolkit that lets humans and AI agents read and control a Unity/Quest XR client
+- [Ubiq-Genie](https://github.com/UCL-VR/ubiq-genie) - LLM conversational agents and voice-driven texture generation in social VR, built on Ubiq
+- [LLMUnity](https://github.com/undreamai/LLMUnity) - Local LLM characters inside Unity without a cloud API
+- [CUIfy the XR](https://gitlab.lrz.de/hctl/cuify) - Unity package chaining speech-to-text, an LLM, and text-to-speech for XR NPCs ([paper](https://arxiv.org/abs/2411.04671))
+- [Meta agentic tools](https://github.com/meta-quest/agentic-tools) - Agent skills for Quest development with coding agents
+
+#### User studies and social VR
+- [Unity Experiment Framework (UXF)](https://github.com/immersivecognition/unity-experiment-framework) - Session/block/trial structure and data logging for human behavior experiments in Unity
+- [VRQuestionnaireToolkit](https://github.com/MartinFk/VRQuestionnaireToolkit) - In-VR questionnaires so participants can answer without taking off the headset
+- [Ubiq](https://github.com/UCL-VR/ubiq) - UCL's Unity networking library for multi-user VR research and teaching
+
+#### 3D capture and Gaussian splatting
+- [gsplat](https://github.com/nerfstudio-project/gsplat) + [SuperSplat](https://github.com/playcanvas/supersplat) - Train a splat from phone video, then clean it in the browser. *Starting question: how capture protocol affects the visual quality of a lab scene viewed in VR.*
+- [UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting) / [Spark](https://github.com/sparkjsdev/spark) - View splats in Unity or in WebXR on a headset
+- [VGGT](https://github.com/facebookresearch/vggt) / [MapAnything](https://github.com/facebookresearch/map-anything) - Feed-forward reconstruction from a handful of images; compare against classic SfM
+
+#### Egocentric data and hand tracking
+- [Project Aria Tools](https://github.com/facebookresearch/projectaria_tools) - C++/Python tools and open datasets from Meta's Aria research glasses
+- [HOT3D](https://github.com/facebookresearch/hot3d) - Egocentric multi-view hand and object tracking dataset (CVPR 2025)
+- [HaMeR](https://github.com/geopavlakos/hamer) / [WiLoR](https://github.com/rolpotamias/WiLoR) - Single-image 3D hand reconstruction baselines
+
+#### Creative tools
+- [Open Brush](https://github.com/icosa-foundation/open-brush) - Community fork of Tilt Brush; a full VR app codebase to study or extend
+
+### Research Projects (Paper Code & Datasets)
+
+Official code or data released with XR research papers. Useful as baselines to reproduce before extending.
+
+#### Interaction and AI in XR
+- [MR-Compare](https://github.com/changruizhu96/MR-Compare) - Spatially grounded visual comparison of 3D Gaussian Splatting, meshes, and the physical environment in MR (IEEE ISMAR 2026)
+- [ProCap](https://ZimoCao.github.io/ProCap/) - Project page with source code, pre-trained models, the RGBP dataset, and an XR Privacy SDK (IEEE VR 2026)
+- [XR-Objects](https://github.com/google/xr-objects) - Google prototype that anchors LLM queries and digital actions onto real objects ("Augmented Object Intelligence")
+- [LLMR](https://github.com/microsoft/LLMR) - Microsoft framework for creating and modifying interactive Unity scenes with LLMs in real time
+
+#### Perception, displays, and ergonomics (NYU Immersive Computing Lab)
+- [what-is-hdr](https://github.com/NYU-ICL/what-is-hdr) - Perceptual impact of luminance and contrast in immersive displays (SIGGRAPH 2025)
+- [PEAPODs](https://github.com/NYU-ICL/pea-pods) - Perceptual evaluation of power-saving algorithms for XR displays (SIGGRAPH 2024)
+- [xr-ergonomics-neck-comfort](https://github.com/NYU-ICL/xr-ergonomics-neck-comfort) - Modeling and predicting neck muscle contraction in VR/AR (SIGGRAPH 2023)
+- [xr-emg-force-interface](https://github.com/NYU-ICL/xr-emg-force-interface) - Force-aware VR/AR interaction via electromyography (SIGGRAPH Asia 2022)
+
+#### Scene understanding from egocentric devices
+- [SceneScript](https://github.com/facebookresearch/scenescript) - Meta's code release for reconstructing room layouts as structured language
+- [EgoLifter](https://github.com/facebookresearch/egolifter) - Open-world 3D segmentation for egocentric perception (ECCV 2024)
+
+#### Full-body pose and avatars from headset signals
+- [AvatarPoser](https://github.com/eth-siplab/AvatarPoser) - Full-body pose from headset and controller poses only (ECCV 2022)
+- [EgoPoser](https://github.com/eth-siplab/EgoPoser) - Real-time egocentric pose estimation from sparse and intermittent observations (ECCV 2024)
+- [EgoAllo](https://github.com/brentyi/egoallo) - Body and hand motion estimation from egocentric sensing
+- [ava-256](https://github.com/facebookresearch/ava-256) - Train universal codec avatars (Meta)
+
+#### Egocentric datasets
+- [Ego4D](https://github.com/facebookresearch/Ego4d) - Large egocentric video dataset with download, visualization, and feature tools
+- [Nymeria](https://github.com/facebookresearch/nymeria_dataset) - Egocentric full-body motion dataset recorded with Project Aria glasses and motion capture
 
 ### AI
 - [AI Building Blocks Demos](https://github.com/dilmerv/AIBuildingBlocksDemos) - Samples including Object Detection, Large Language Models (LLMs), Text To Speech (TTS), and Speech To Text (STT).
